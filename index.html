@@ -1,109 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Bit Left | No, back again</title>
+<meta name="description" content="A poster shop page where somebody hangs a picture and the spirit level has an opinion as you scroll.">
+<link rel="icon" href="img/hot.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">A Bit Left</a>
+  <nav aria-label="Main"><a href="#make">Hanging</a><a href="#menu">Posters</a><a href="#about">Frames</a><a href="#find">Help</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>No, back</i></span> <span><i>a bit</i></span></h1>
+  <div class="fr f1"><img src="img/sky.webp" alt="A poster of a pink and green sky over red mountains" width="680" height="900"></div><div class="fr f2"><img src="img/hot.webp" alt="A poster of orange mountains under a dark round sky" width="680" height="900"></div>
+  <div class="say"><p>Seven posters of places that are far away. The nail is included. The arguing is free.</p><a class="btn" href="#menu">See the posters</a></div>
+</div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="wl"><rect width="600" height="600" rx="30"/></clipPath></defs><g clip-path="url(#wl)"><rect width="600" height="600" fill="#7fc4c0"/><g id="rm"><path d="M-140 520H740V760H-140Z" fill="#c98a5a"/><path d="M-140 520H740" stroke="#fdf8ef" stroke-width="16"/><rect x="90" y="430" width="420" height="110" rx="26" fill="#e8542b"/><rect x="60" y="400" width="74" height="146" rx="28" fill="#f26b43"/><rect x="466" y="400" width="74" height="146" rx="28" fill="#f26b43"/><path d="M300 446V510" stroke="#b83c18" stroke-width="5"/><path d="M96 546V572M504 546V572" stroke="#13202e" stroke-width="12" stroke-linecap="round"/></g><g id="pi"><path d="M300 62L204 116M300 62L396 116" stroke="#13202e" stroke-width="4"/><rect x="176" y="112" width="248" height="306" fill="#13202e"/><rect x="188" y="124" width="224" height="282" fill="#fdf8ef"/><image href="img/hot.webp" x="204" y="140" width="192" height="250" preserveAspectRatio="xMidYMid slice"/><g id="lv"><rect x="190" y="80" width="220" height="34" rx="6" fill="#ffd23f"/><rect x="262" y="86" width="76" height="22" rx="11" fill="#c9f26b"/><path d="M286 86V108M314 86V108" stroke="#13202e" stroke-width="3"/><circle id="bb" cy="97" r="8" fill="#fff"/></g></g><circle cx="300" cy="60" r="9" fill="#13202e"/>
+<g id="sp"><path d="M36 40H196Q212 40 212 56V96Q212 112 196 112H96L60 146V112H36Q20 112 20 96V56Q20 40 36 40Z" fill="#fff"/><text x="116" y="88" text-anchor="middle" font-size="30" fill="#13202e" id="st"></text></g></g></svg></div>
+  <div><h2>Step back and look</h2><ol id="steps">
+    <li><h3>Left a bit</h3><p>They say it from the sofa.</p></li>
+    <li><h3>Too much</h3><p>You went left. That was the job.</p></li>
+    <li><h3>Back. Back. There</h3><p>No. It was good before.</p></li>
+    <li><h3>Perfect</h3><p>Now the sofa is crooked.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Holes in the wall</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive login form with slider images - Bedimcode</title>
-   </head>
-   <body>
-      <div class="login container grid">
-         <div class="login__container grid">
-            <div class="login__swiper swiper">
-               <div class="login__swiper-data">
-                  <p class="login__swiper-subtitle">Welcome Back</p>
-                  <h1 class="login__swiper-title">Hello Developer, <br> Sign In To Get Started</h1>
-               </div>
-
-               <div class="login__swiper-social">
-                  <p class="login__swiper-subtitle">Our Social Media</p>
-
-                  <div class="login__swiper-links">
-                     <a href="https://www.facebook.com/bedimcode/" target="_blank" class="login__swiper-link">
-                        <i class="ri-facebook-circle-line"></i>
-                     </a>
-                     
-                     <a href="https://www.instagram.com/bedimcode/" target="_blank" class="login__swiper-link">
-                        <i class="ri-instagram-line"></i>
-                     </a>
-
-                     <a href="https://x.com/bedimcode" target="_blank" class="login__swiper-link">
-                        <i class="ri-twitter-x-line"></i>
-                     </a>
-
-                     <a href="https://dribbble.com/" target="_blank" class="login__swiper-link">
-                        <i class="ri-dribbble-fill"></i>
-                     </a>
-
-                     <a href="https://github.com/bedimcode" target="_blank" class="login__swiper-link">
-                        <i class="ri-github-line"></i>
-                     </a>
-                  </div>
-               </div>
-
-               <div class="swiper-wrapper">
-                  <img src="assets/img/img-1.png" alt="image" class="login__swiper-img swiper-slide">
-
-                  <img src="assets/img/img-2.png" alt="image" class="login__swiper-img swiper-slide">
-                  
-                  <img src="assets/img/img-3.png" alt="image" class="login__swiper-img swiper-slide">
-               </div>
-
-               <div class="swiper-pagination"></div>
-            </div>
-   
-            <div class="login__area grid">
-               <div class="login__data">
-                  <h1 class="login__title">Welcome Back 👋</h1>
-      
-                  <p class="login__description">Please enter you details.</p>
-      
-                  <button class="login__button-border">
-                     <i class="ri-apple-fill"></i> Sign in with Apple
-                  </button>
-               </div>
-   
-               <span class="login__line">or</span>
-   
-               <form action="" class="login__form">
-                  <div class="login__content grid">
-                     <div class="login__box">
-                        <input type="email" name="email" placeholder="Email" class="login__input">
-                        <i class="ri-mail-line"></i>
-                     </div>
-      
-                     <div class="login__box">
-                        <input type="password" name="password" placeholder="Password" class="login__input" id="loginPass">
-                        <i class="ri-eye-line login__eye" id="loginEye"></i>
-                     </div>
-                  </div>
-   
-                  <a href="#" class="login__forgot">Forgot Password?</a>
-   
-                  <button type="submit" class="login__button">Log In</button>
-               </form>
-               
-               <p class="login__switch">
-                  Don’t have an account? 
-                  <a href="#" class="login__sign">Sign Up</a>
-               </p>
-            </div>
-         </div>
-      </div>
-      
-      <!--=============== SWIPER JS ===============-->
-      <script src="assets/js/swiper-bundle.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">About the frame</h2><p class="rise">Oak or black, both a little heavier than you think. The back has two hooks, because with one hook it is always crooked.</p><p class="rise">With two hooks it is sometimes crooked.</p></div>
+  <div class="pic2 rise"><div class="fr f3"><img src="img/ship.webp" alt="A poster of a glowing planet over a lake" width="680" height="900" loading="lazy"></div></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><div class="fr f3"><img src="img/moon.webp" alt="A poster of a big planet above the clouds" width="544" height="540" loading="lazy"></div></div>
+  <div><h2 class="rise">What is the wall made of?</h2><p class="rise">Knock on it. A dull sound is brick. A nice sound is not brick, and you should call us before you do anything.</p><p class="rise"><a class="btn" href="#menu">Choose a poster</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(21vw,336px)"><span style="--i:0">S</span><span style="--i:1">t</span><span style="--i:2">r</span><span style="--i:3">a</span><span style="--i:4">i</span><span style="--i:5">g</span><span style="--i:6">h</span><span style="--i:7">t</span></p><div class="wrap foot"><p>Well. Straight enough.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

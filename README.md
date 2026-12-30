@@ -1,15 +1,20 @@
-# Responsive Login Form With Slider Images
-## [Watch it on youtube](https://youtu.be/lO6Z4giY-jk)
-### Responsive Login Form With Slider Images
+# A Bit Left
 
-- Responsive Login Form With Slider Images Using HTML CSS JavaScript 
-- Contains a cool login form.
-- Includes an eye icon to show and hide the password.
-- Contains beautiful sliding images using Swiper Js.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+a poster shop website where somebody hangs a picture and the spirit level has an opinion It works on phones and computers.
 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+## Run it
 
-![preview img](/preview.png)
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on Responsive Login Form With Slider Images The page, styles and scripts were rewritten; the images come from the original.
